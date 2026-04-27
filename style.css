@@ -1,0 +1,139 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body { 
+    font-family: Arial, sans-serif; 
+    overflow-x: hidden; 
+}
+
+/* Background Video */
+#bg-video {
+    position: fixed; 
+    right: 0; 
+    bottom: 0;
+    min-width: 100%; 
+    min-height: 100%;
+    z-index: -1; 
+    object-fit: cover;
+}
+
+/* Steps/Pages */
+.step {
+    display: none; 
+    min-height: 100vh;
+    justify-content: center; 
+    align-items: center;
+    flex-direction: column; 
+    text-align: center;
+    padding: 20px; 
+    background: rgba(0,0,0,0.4);
+}
+
+.step.active { 
+    display: flex; 
+}
+
+/* White Box */
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px; 
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    max-width: 500px; 
+    width: 90%;
+}
+
+h1 { 
+    color: #e91e63; 
+    font-size: 2.5rem; 
+    margin-bottom: 20px; 
+}
+
+input {
+    padding: 15px; 
+    font-size: 1.2rem;
+    border: 3px solid #e91e63; 
+    border-radius: 10px;
+    width: 100%; 
+    margin: 20px 0; 
+    text-align: center;
+}
+
+button {
+    padding: 15px 40px; 
+    font-size: 1.2rem;
+    background: #e91e63; 
+    color: white;
+    border: none; 
+    border-radius: 10px;
+    cursor: pointer; 
+    margin: 10px; 
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+button:hover { 
+    background: #c2185b; 
+    transform: scale(1.05); 
+}
+
+/* Teddy Animation */
+.teddy {
+    width: 200px; 
+    animation: bounce 2s infinite; 
+    margin: 20px;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* Gift Box Animation */
+.gift-box {
+    width: 150px; 
+    cursor: pointer; 
+    animation: shake 1s infinite;
+}
+
+@keyframes shake {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-5deg); }
+    75% { transform: rotate(5deg); }
+}
+
+/* Gallery */
+.gallery {
+    display: flex; 
+    justify-content: center; 
+    gap: 15px;
+    margin: 20px 0; 
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 100px; 
+    height: 100px; 
+    border-radius: 10px;
+    border: 3px solid #e91e63; 
+    object-fit: cover;
+}
+
+/* Final Message Box */
+.final-message {
+    font-size: 1.5rem; 
+    color: #333; 
+    margin: 20px 0;
+    padding: 20px; 
+    background: #fce4ec; 
+    border-radius: 10px;
+}
+
+.final-message h2 { 
+    color: #e91e63; 
+    font-size: 2rem; 
+    margin: 15px 0; 
+}

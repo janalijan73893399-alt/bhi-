@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teddy Gift For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="video..mp4"  controls type="video/mp4">
+    </video>
+
+    <!-- STEP 1: NAAM LIKHO -->
+    <div id="step1" class="step active">
+        <div class="container">
+            <img src="roz 5.jpeg" class="teddy" alt="Teddy">
+            <h1>Enter Your Name</h1>
+            <p>Teddy has a special gift for you! 🧸</p>
+            <input type="text" id="nameInput" placeholder="Type your name here...">
+            <br>
+            <button onclick="nextStep(2)">Next Step →</button>
+        </div>
+    </div>
+
+    <!-- STEP 2: GIFT BOX -->
+    <div id="step2" class="step">
+        <div class="container">
+            <h1 id="welcomeName">Hello!</h1>
+            <img src="img5.jpeg" class="gift-box" alt="Gift" onclick="openGift()">
+            <p>Click on the gift box! 🎁</p>
+            <button onclick="nextStep(3)">Meet Teddy 🧸</button>
+        </div>
+    </div>
+
+    <!-- STEP 3: FINAL TEDDY -->
+    <div id="step3" class="step">
+        <div class="container">
+            <img src="ali bro.jpeg" class="teddy" alt="Teddy">
+            <h1 id="finalName">Dear Friend</h1>
+            <div class="gallery">
+                <img src="gg.jpeg" alt="Pic 1">
+                <img src="img5.jpeg" alt="Pic 2">
+                <img src="ali bro.jpeg" alt="Pic 3">
+            </div>
+            <div class="final-message">
+                <p>🧸 Teddy says:</p>
+                <h2 id="giftMessage">Long Life & Happiness & you are very bueatiful and gourgeous!</h2>
+                <p>May Allah bless you always ❤️</p>
+            </div>
+            <button onclick="speakMessage()">🔊 Listen to Teddy</button>
+            <button onclick="nextStep(1)">🔄 Start Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
